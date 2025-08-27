@@ -1,0 +1,20 @@
+Single Line Comment : //Comment_goes_here and all formatted characters are allowed
+Contained Comment : /*Comment goes between the reference stars*/
+List Seperator : ,
+Parameter Holder : (parameter)
+Code Block Container : {PhantomScript.CodeExample}
+Attribute : [Attribute]
+Array : []
+// the Array square brackets contain the size of array. The amount of array brackets side by side indicate how many dimensions there are or you can Array[7]×20 for an array with 7 spaces and 20 dimensions
+Function assignment : ƒ _namedFunction
+Function call : ƒ(_parameters)
+Action : Action _namedAction<T=_Target, T2_Targets, P=_Parameter, R=Results>
+Type : Type
+Type creation : new Type namedType
+Variable : ᵛnamedType //The variable named type must be an existing data Type or it will be handled as a binary of whatever the compiler estimates as appropriate
+Force Assign Result from a constructed expression, method, function or other construct : ʀ = namedResult
+Classification Construction : class NamedClass { This is the base class/* CodeLogic Goes Here */}
+Calling a class for Class Implementation : Class NamedClass( High_Order_Parameters ) { Additional code }
+Binary : Binary namedBinary=01 //Write whatever named binary bits you want to assign to the name
+Capsule : ⁌⁍ //Text Goes Between the Indicators
+Inline Code AI help caller : «RequestedCommandTransfer»
